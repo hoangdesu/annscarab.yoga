@@ -13,7 +13,7 @@
   let status: Status = $state('idle');
   let form: HTMLFormElement | undefined = $state();
 
-  const interests = [...classes.items.map((item) => item.title), contactForm.notSureOption];
+  const interests = [...classes.formats, ...classes.items].map((item) => item.title).concat(contactForm.notSureOption);
 
   function fieldsOf(data: FormData) {
     return {

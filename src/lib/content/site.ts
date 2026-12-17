@@ -188,34 +188,51 @@ export const classes = {
 	heading: 'Yoga Designed Around You',
 	intro:
 		'Whether you are recovering from injury, improving mobility, reducing stress, or simply looking for a gentle and mindful practice, each session is tailored to your individual needs.',
-	items: [
+	/** How you attend — shown as two featured cards above the practice styles. */
+	formats: [
 		{
 			title: 'Private Yoga',
+			icon: 'person',
 			description:
 				'One-on-one sessions, online or in person, built entirely around your body, goals and pace.'
 		},
 		{
+			title: 'Group Yoga',
+			icon: 'group',
+			description:
+				'Welcoming group classes where you move and breathe alongside others, at a gentle pace with options for every body.'
+		}
+	] satisfies Service[],
+	stylesHeading: 'Choose your practice',
+	/** What you practise — numbered cards. */
+	items: [
+		{
 			title: 'Gentle & Beginner Yoga',
+			icon: 'sprout',
 			description:
 				'An unhurried introduction to yoga. No experience or flexibility needed, just curiosity.'
 		},
 		{
 			title: 'Restorative Yoga',
+			icon: 'moon',
 			description:
 				'Long, fully supported poses with props that let the body rest deeply and recover.'
 		},
 		{
 			title: 'Balance Yoga',
+			icon: 'tree-pose',
 			description:
 				'Practice focused on stability, posture and core strength, so you feel steady in everyday life.'
 		},
 		{
 			title: 'Pranayama · Breathing Practice',
+			icon: 'wind',
 			description:
 				'Guided breathing techniques to calm the nervous system and bring more ease to each day.'
 		},
 		{
 			title: 'Meditation',
+			icon: 'lotus',
 			description:
 				'Simple mindfulness and gratitude meditation to quiet the mind and nurture a positive outlook.'
 		}

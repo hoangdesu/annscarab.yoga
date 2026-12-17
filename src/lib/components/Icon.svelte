@@ -10,6 +10,9 @@
     | 'arrow'
     | 'menu'
     | 'close'
+    // Class formats
+    | 'person'
+    | 'group'
     // Therapeutic focus areas
     | 'spine'
     | 'shoulders'
@@ -52,6 +55,16 @@
     <path d="M10.2 16.4C7.4 16.3 4.4 15 2.5 13c2.2-.6 4.6-.2 6.6 1" />
     <path d="M13.8 16.4c2.8-.1 5.8-1.4 7.7-3.4-2.2-.6-4.6-.2-6.6 1" />
     <path d="M6 19c3.8 1.1 8.2 1.1 12 0" />
+  {:else if name === 'person'}
+    <circle cx="12" cy="7.5" r="3.2" />
+    <path d="M5.5 20.5c0-3.7 2.9-6.2 6.5-6.2s6.5 2.5 6.5 6.2" />
+  {:else if name === 'group'}
+    <circle cx="12" cy="7.8" r="2.7" />
+    <path d="M7.4 20.5c0-3.1 2.1-5.2 4.6-5.2s4.6 2.1 4.6 5.2" />
+    <circle cx="4.9" cy="10.2" r="2" />
+    <path d="M2 19.5c0-2.3 1.3-3.9 3-4.3" />
+    <circle cx="19.1" cy="10.2" r="2" />
+    <path d="M22 19.5c0-2.3-1.3-3.9-3-4.3" />
   {:else if name === 'spine'}
     <rect x="9.4" y="2.8" width="5.2" height="2.6" rx="1.3" />
     <rect x="9.9" y="6.6" width="5.2" height="2.6" rx="1.3" />

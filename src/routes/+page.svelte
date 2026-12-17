@@ -179,9 +179,21 @@
     />
     <LotusDivider class="mt-12" />
 
-    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <!-- How you practise: private or group -->
+    <div class="mt-12 grid gap-6 md:grid-cols-2">
+      {#each classes.formats as item, i (item.title)}
+        <ClassCard {...item} featured delay={i * 120} />
+      {/each}
+    </div>
+
+    <h3 class="caps-heading mt-16 text-center text-xl sm:text-2xl">{classes.stylesHeading}</h3>
+
+    <!-- What you practise: 12-column grid so the final cards sit centred, never orphaned. -->
+    <div class="styles mt-10 grid gap-6 sm:grid-cols-12">
       {#each classes.items as item, i (item.title)}
-        <ClassCard {...item} index={i} delay={(i % 3) * 120} />
+        <div class="style-item sm:col-span-6 lg:col-span-4">
+          <ClassCard {...item} index={i} delay={(i % 3) * 120} />
+        </div>
       {/each}
     </div>
 
@@ -309,6 +321,23 @@
   }
 
   /* Soft cream wash behind the lotus, like the brochure's pond panel. */
+  /* Centre the last card (tablet) and last two cards (desktop) of the practice styles. */
+  @media (min-width: 640px) {
+    .styles .style-item:nth-child(5) {
+      grid-column: 4 / span 6;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .styles .style-item:nth-child(4) {
+      grid-column: 3 / span 4;
+    }
+
+    .styles .style-item:nth-child(5) {
+      grid-column: 7 / span 4;
+    }
+  }
+
   .lotus-panel {
     background: radial-gradient(120% 90% at 75% 50%, rgb(232 234 220 / 0.85), rgb(248 244 235 / 0.4) 70%);
   }
