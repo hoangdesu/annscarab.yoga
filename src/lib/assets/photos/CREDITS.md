@@ -6,6 +6,4 @@ Stock photos are from [Unsplash](https://unsplash.com) and used under the [Unspl
 
 | File | Photographer | Source |
 | --- | --- | --- |
-| `yoga-silhouette-dusk.jpg` | Yannic Läderach | https://unsplash.com/photos/4InW0sYpW-M |
 | `pine-forest-light.jpg` | Filip Varga | https://unsplash.com/photos/plJyhN8LdWo |
-| `white-lotus.jpg` | Duong Ngan | https://unsplash.com/photos/9Y0_FDHuNno |

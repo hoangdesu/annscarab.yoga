@@ -10,12 +10,12 @@
  */
 import heroAnnCanyon from '$lib/assets/photos/hero-ann-canyon.jpg?enhanced';
 import annCanyonPortrait from '$lib/assets/photos/ann-canyon-portrait.jpg?enhanced';
-import gardenPractice from '$lib/assets/photos/garden-practice.jpg?enhanced';
 import gardenPractice2 from '$lib/assets/photos/garden-practice-2.jpg?enhanced';
+import yogaCertificate from '$lib/assets/photos/yoga-certificate.jpg?enhanced';
 import leafInLight from '$lib/assets/photos/leaf-in-light.jpg?enhanced';
-import yogaSilhouetteDusk from '$lib/assets/photos/yoga-silhouette-dusk.jpg?enhanced';
 import pineForestLight from '$lib/assets/photos/pine-forest-light.jpg?enhanced';
-import whiteLotus from '$lib/assets/photos/white-lotus.jpg?enhanced';
+import meditationCat from '$lib/assets/photos/meditation-cat-blue-mat.jpg?enhanced';
+import whiteHibiscus from '$lib/assets/photos/white-hibiscus.jpg?enhanced';
 
 type Picture = typeof heroAnnCanyon;
 
@@ -39,14 +39,14 @@ export const images = {
 		position: '50% 60%'
 	},
 	breath: {
-		src: yogaSilhouetteDusk,
-		alt: 'Silhouette of a person in tree pose, arms raised, against a warm dusk sky',
+		src: meditationCat,
+		alt: 'A woman meditating on a blue yoga mat with a tabby cat beside her',
 		position: '50% 50%'
 	},
 	about: {
-		src: gardenPractice2,
-		alt: 'Ann and a student balancing together in dancer pose in a sunny flower garden',
-		position: '50% 55%'
+		src: yogaCertificate,
+		alt: 'Yoga Alliance–registered 300-hour Advanced Yoga Teacher Training certificate from Balanced Yoga Academy, awarded to Nguyet Nga Huynh in August 2026',
+		position: '50% 50%'
 	},
 	therapeutic: {
 		src: leafInLight,
@@ -70,14 +70,14 @@ export const galleryPhotos: GalleryPhoto[] = [
 		position: '45% 50%'
 	},
 	{
-		src: whiteLotus,
-		alt: 'A white lotus flower resting on a green lotus leaf',
+		src: whiteHibiscus,
+		alt: 'A white hibiscus flower with a crimson centre, covered in dewdrops, against a bright green canopy and blue sky',
 		category: 'Flowers',
-		caption: 'White lotus',
-		position: '50% 45%'
+		caption: 'Dew-kissed hibiscus',
+		position: '50% 66%'
 	},
 	{
-		src: gardenPractice,
+		src: gardenPractice2,
 		alt: 'Ann and a student in dancer pose among the flowers of a summer garden',
 		category: 'Practice',
 		caption: 'Practice in the garden',
