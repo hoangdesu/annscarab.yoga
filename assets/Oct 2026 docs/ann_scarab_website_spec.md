@@ -632,13 +632,3 @@ The ideal visitor journey is:
 
 **See the light → slow down → read about breath → meet Ann → discover therapeutic yoga → explore classes → feel comfortable booking a class.**
 
----
-
-## 25. Domain Note
-
-The conversation has referenced both:
-
-- `annscarab.com`
-- `annscarab.yoga`
-
-Before production deployment, confirm which domain is the canonical public website and configure the other domain to redirect to it if appropriate.
